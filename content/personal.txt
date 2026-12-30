@@ -1,0 +1,6 @@
+# Shaxsiy akkauntingizga (@abdusharipovizzatbek) yozganlarga bot shu ma'lumotlar asosida javob beradi.
+# O'zingiz haqingizda yozing: nima bilan shug'ullanasiz, qachon javob berasiz, muhim ishlar uchun nima qilish kerak.
+# O'zgartirgandan keyin botga /reload yuboring.
+
+Izzatbek hozir band, xabarni ko'rgach o'zi javob beradi.
+Odatda bir necha soat ichida javob beradi.

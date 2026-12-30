@@ -1,0 +1,14 @@
+[Unit]
+Description=Telegram bot (@IzzatbekAbdusharipovBot)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=%h/Desktop/telegram-bot
+ExecStart=%h/Desktop/telegram-bot/.venv/bin/python -m bot.main
+Restart=always
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target

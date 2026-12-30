@@ -1,0 +1,17 @@
+# Bu faylga biznesingiz haqidagi BARCHA ma'lumotni yozing. AI faqat shu asosda javob beradi.
+# O'zgartirgandan keyin botga /reload yuboring.
+
+Kompaniya: "Namuna Servis" — maishiy texnika ta'mirlash.
+Manzil: Toshkent, Chilonzor tumani, 9-kvartal, 12-uy. Mo'ljal: Chilonzor metrosi.
+Ish vaqti: Dushanba–Shanba 09:00–19:00. Yakshanba dam olish kuni.
+Telefon: +998 90 000 00 00
+
+Xizmatlar va narxlar:
+- Kir yuvish mashinasi ta'miri: 150 000 so'mdan
+- Muzlatkich ta'miri: 200 000 so'mdan
+- Konditsioner tozalash: 120 000 so'm
+- Ustaning uyga chiqishi: shahar ichida bepul (ta'mir buyurtma qilinsa)
+
+Kafolat: barcha ta'mirlarga 3 oy kafolat.
+To'lov: naqd, Click, Payme, karta.
+Usta odatda ariza qoldirilgan kunning o'zida yoki ertasiga keladi.
